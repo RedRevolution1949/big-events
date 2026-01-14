@@ -1,0 +1,98 @@
+BODY {
+ 	MARGIN-LEFT: 6%; 
+	MARGIN-RIGHT: 6%;
+	background-color: #E4EBF1;
+
+}
+
+
+p.intr{
+	width:100%; 
+	font-size: 12px;
+	margin-left :-12%;
+}
+
+h1{
+
+	LINE-HEIGHT:200%;
+	text-align: center;
+}
+
+h2{
+
+	LINE-HEIGHT:100%;
+	text-align: center;
+}
+h3{
+
+	LINE-HEIGHT:100%;
+	text-align: center;
+}
+
+h4{
+
+	LINE-HEIGHT:100%;
+	text-align: center;
+}
+
+p {
+	text-indent:2em; 
+	line-height:165%;
+}
+
+.notelink{
+
+	vertical-align:super; 
+	font-size:smaller;
+}
+
+.quote{
+	text-indent:2em;
+	margin: 10px 0 10px 30px;
+	padding: 0 0 0 5px;
+	border-left: 3px solid;
+	font-size:90%;
+	line-height: 150%;
+
+}
+
+
+div.footnote{
+
+	padding:0.5ex 2ex;
+	background-color: #c0c0c0;
+
+}
+
+p.footnote{
+	line-height: 150%;
+}
+
+.endnote{
+
+	border-top: 6px solid;
+
+}
+
+hr.head{height: 3px;color:#000000;}
+
+pre {
+	font-size:100%;
+	line-height:150%;
+	white-space: pre-wrap; /* css-3 */
+	white-space: -moz-pre-wrap !important; /* mozilla, since 1999 */
+	white-space: -pre-wrap; /* opera 4-6 */
+	white-space: -o-pre-wrap; /* opera 7 */
+	word-wrap: break-word; /* internet explorer 5.5+ */
+}
+
+
+.content {LINE-HEIGHT:165%; FONT-FAMILY:"ËÎÌו"; MARGIN-left:12%; MARGIN-right: 12%;}
+.content IMG {MARGIN: 7px}
+.TitleLinks {TEXT-ALIGN: center}
+.TitleLinks .content {LINE-HEIGHT: 20pt}
+.TitleLinks .content IMG {MARGIN-TOP: 7px; MARGIN-BOTTOM: 7px}
+A:link {COLOR: #0033cc; TEXT-DECORATION: none}
+A:visited {COLOR: #0033cc; TEXT-DECORATION: none}
+A:active {COLOR: #0000ff; TEXT-DECORATION: none}
+A:hover {COLOR: #ff0000; TEXT-DECORATION: underline}
